@@ -10,7 +10,7 @@ O objetivo é **clicar no Ralph** que aparece de forma aleatória na tela para m
 ## 🚀 Tecnologias utilizadas
 - **HTML5** → Estrutura do jogo  
 - **CSS3** → Estilização e layout  
-- **JavaScript (ES6+)** → Lógica do jogo e interação  
+- **JavaScript** → Lógica do jogo e interação 
 
 ---
 
